@@ -1,8 +1,12 @@
 # Hi there 👋 I'm Aman Patel
+<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="500">
 
-🚀 MERN Stack Developer | 🤖 Robotics Enthusiast | 🔗 Web3 Builder | 🛠️ Problem Solver  
 
-I’m a passionate developer from Nagpur, Maharashtra, India who loves building real-world tech solutions using full-stack development, robotics, automation, and blockchain technologies.
+## 🛠️ Tools & Technologies I Use
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,mongodb,express,python,flask,sqlite,cpp,c,arduino,git,github,solidity,html,css" />
+</p>
 
 ---
 
@@ -71,39 +75,7 @@ I enjoy building intelligent robots and embedded systems including:
 
 ---
 
-## 🌐 Organizations & Work
 
-### Rotaract Club Website
-🔗 https://rotaractpce.in
-
-### Startup / LLP
-🚀 4BITSLABS TECHNOLOGIES LLP
-
----
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
----
-
-## 🛠️ Tools & Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,mongodb,express,python,flask,sqlite,cpp,c,arduino,git,github,solidity,html,css" />
-</p>
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/YOUR_LINK
-- Portfolio: https://yourportfolio.com
-- Email: yourmail@example.com
-
----
 
 ## ⚡ Fun Fact
 
