@@ -50,7 +50,7 @@
 - 🚚 Water Inventory & Delivery Management System
 - 🧭 Campus Navigation System
 - 🏠 Roommate & Rental Platform
-- 🎮 Error Detection Coding Games
+- 🎮 Error Detection Coding Game
 - 🤖 Autonomous Maze Solving Robot
 - 🔗 Blockchain-based Data Storage Concepts
 
